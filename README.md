@@ -52,7 +52,7 @@ cd dvmcp-lab
 python3 -m venv env
 source env/bin/activate
 pip install -r requirements.txt
-#   equivale a: pip install "mcp[cli]>=1.8,<2.0" ollama
+#   equivale a: pip install "mcp[cli]>=1.0.0,<2.0.0" ollama
 
 # 4. Ollama e modello locale
 curl -fsSL https://ollama.com/install.sh | sh

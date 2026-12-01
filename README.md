@@ -45,7 +45,7 @@ sudo apt install -y python3 python3-pip python3-venv curl git
 sudo apt install -y iputils-ping dnsutils traceroute netcat-openbsd
 
 # 2. Clona il repository
-git clone <URL-DEL-TUO-REPOSITORY> dvmcp-lab
+git clone https://github.com/Aless0411/dvmcp-lab.git dvmcp-lab
 cd dvmcp-lab
 
 # 3. Ambiente virtuale e dipendenze Python
